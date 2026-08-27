@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>פתרונות — עבודות עץ ושיפוצים כלליים | תומר</title>
+<meta name="description" content="פתרונות — עבודות עץ, אלומיניום וחיפויים. פרגולות, דקים, מטבחים, ריצוף ושיפוצים כלליים באזור אורה, ירושלים והסביבה. תומר: 050-8866478">
+<meta name="theme-color" content="#B8763A">
+<link rel="icon" href="img/logo-sm.png">
+<link rel="apple-touch-icon" href="img/logo-sm.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="פתרונות — עבודות עץ ושיפוצים כלליים">
+<meta property="og:description" content="פרגולות, דקים, חיפויים ונגרות. תכנון, ייצור והתקנה באזור אורה, ירושלים והסביבה.">
+<meta property="og:image" content="img/logo-sm.png">
+<meta property="og:locale" content="he_IL">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;600;700;800&amp;family=Assistant:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  html, body { margin:0; padding:0; background:#FBF6EE; }
+  * { box-sizing:border-box; }
+  a { color:#A85C32; text-decoration:none; }
+  a:hover { color:#8A4726; }
+  ::selection { background:#EBD9C4; color:#241A12; }
+  input, textarea, select, button { font-family:'Assistant', sans-serif; }
+  input:focus, textarea:focus, select:focus { outline:2px solid #A85C32; outline-offset:1px; }
+  @keyframes om-fade { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
+  @keyframes om-sheen { 0% { transform:translateX(-130%) skewX(-20deg); } 60%,100% { transform:translateX(340%) skewX(-20deg); } }
+</style>
+</helmet>
+
+<div dir="rtl" style="--ox: {{ ox }}; font-family:'Assistant', sans-serif; background-color:#B98A55; background-image:linear-gradient(rgba(244,226,201,.34), rgba(232,208,178,.42)), url('img/wood-light.jpg'); background-size:auto, 460px 322px; color:#241A12; overflow-x:hidden; position:relative;">
+
+  <sc-if value="{{ showBanner }}" hint-placeholder-val="{{ true }}">
+    <div style="display:flex; align-items:center; justify-content:center; gap:12px; flex-wrap:wrap; padding:9px 16px; background:#F2E9DC; color:#5E4B38; font-size:13.5px; border-bottom:1px solid rgba(36,26,18,.09);">
+      <span style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:11.5px; letter-spacing:.12em; color:var(--ox,#A85C32); border:1px solid rgba(168,92,50,.4); padding:2px 8px; border-radius:2px;">דוגמה</span>
+      <span>הטקסטים והנתונים באתר הם מלל לדוגמה — נחליף בתכנים של תומר. התמונות אמיתיות.</span>
+      <button onClick="{{ hideBanner }}" style="background:none; border:1px solid rgba(36,26,18,.22); color:#5E4B38; width:21px; height:21px; border-radius:50%; cursor:pointer; line-height:1; padding:0;">×</button>
+    </div>
+  </sc-if>
+
+  <header style="position:sticky; top:0; z-index:50; background:rgba(251,246,238,.93); backdrop-filter:blur(10px); border-bottom:1px solid rgba(36,26,18,.1);">
+    <div style="max-width: 1320px; margin: 0 auto; padding: 11px clamp(15px,4vw,24px); display: flex; align-items: center; gap: clamp(10px,2vw,28px); background-color: #6F4634">
+      <a href="#top" style="display:flex; align-items:center; gap:12px; flex-shrink:0;">
+        <img src="img/logo-sm.png" alt="פתרונות — עבודות עץ ושיפוצים" style="width:clamp(40px,10vw,46px); height:clamp(40px,10vw,46px); display:block; filter:drop-shadow(0 3px 6px rgba(36,26,18,.25));">
+        <span style="display:flex; flex-direction:column; line-height:1.1;">
+          <span style="font-family: 'Frank Ruhl Libre',serif; font-weight: 700; font-size: clamp(17px,4.6vw,20px); color: #2C2118">פתרונות</span>
+          <span style="font-size: clamp(9.5px,2.4vw,10.5px); letter-spacing: .13em; color: #BAA896; white-space: nowrap">עץ · אלומיניום · חיפויים</span>
+        </span>
+      </a>
+      <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+        <nav style="display:flex; gap:24px; margin-inline-start:auto; font-size:15px; font-weight:500;">
+          <a href="#services" style="color: #FFFFFF">שירותים</a>
+          <a href="#gallery" style="color: #FFFFFF">עבודות</a>
+          <a href="#words" style="color: #FFFFFF">לקוחות</a>
+          <a href="#quote" style="color: #FFFFFF">הצעת מחיר</a>
+        </nav>
+      </sc-if>
+      <a href="https://www.facebook.com/pitronot" target="_blank" rel="noopener" aria-label="עמוד הפייסבוק של פתרונות" style="width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid rgba(36,26,18,.16); border-radius: 3px; color: #5D67CE; flex-shrink: 0; margin-inline-start: auto; transition: border-color .3s ease, color .3s ease" style-hover="border-color:var(--ox,#B8763A); color:var(--ox,#B8763A);">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.6V13h2.7v8h3.2Z"></path></svg>
+      </a>
+      <a href="tel:0508866478" aria-label="התקשרו 050-8866478" style="display:flex; align-items:center; justify-content:center; gap:9px; background:var(--ox,#A85C32); color:#FDF8F1; min-width:44px; min-height:44px; padding:11px clamp(11px,3vw,18px); border-radius:3px; font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:15.5px; flex-shrink:0;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="flex-shrink:0;"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></svg>
+        <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}"><span>050-8866478</span></sc-if>
+      </a>
+    </div>
+  </header>
+
+  <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+    <nav style="position:sticky; top:66px; z-index:49; display:flex; gap:8px; overflow-x:auto; padding:9px clamp(15px,4vw,24px); background:rgba(251,246,238,.94); backdrop-filter:blur(10px); border-bottom:1px solid rgba(36,26,18,.1);">
+      <a href="#services" style="flex:0 0 auto; font-size:14px; font-weight:500; color:#4A3A2A; border:1px solid rgba(36,26,18,.14); border-radius:100px; padding:8px 14px; white-space:nowrap;">שירותים</a>
+      <a href="#gallery" style="flex:0 0 auto; font-size:14px; font-weight:500; color:#4A3A2A; border:1px solid rgba(36,26,18,.14); border-radius:100px; padding:8px 14px; white-space:nowrap;">עבודות</a>
+      <a href="#words" style="flex:0 0 auto; font-size:14px; font-weight:500; color:#4A3A2A; border:1px solid rgba(36,26,18,.14); border-radius:100px; padding:8px 14px; white-space:nowrap;">לקוחות</a>
+      <a href="#quote" style="flex:0 0 auto; font-size:14px; font-weight:500; color:#4A3A2A; border:1px solid rgba(36,26,18,.14); border-radius:100px; padding:8px 14px; white-space:nowrap;">הצעת מחיר</a>
+    </nav>
+  </sc-if>
+
+  <section id="top" style="position:relative;">
+    <sc-if value="{{ heroA }}" hint-placeholder-val="{{ true }}">
+      <div style="max-width:1320px; margin:0 auto; padding:clamp(30px,5vw,76px) clamp(15px,4vw,24px) clamp(40px,6vw,86px); display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%,330px),1fr)); gap:clamp(28px,4.5vw,68px); align-items:center;">
+        <div style="position:relative; z-index:2;">
+          <div style="display:inline-flex; align-items:center; gap:9px; background:#F2E9DC; border-radius:100px; padding:7px 15px; font-size:13px; color:#6B5744; margin-bottom:26px;">
+            <span style="width:6px; height:6px; background:#5C8A6B; border-radius:50%;"></span>
+            אזור אורה, ירושלים והסביבה · א׳–ה׳ 9:00–18:00
+          </div>
+          <h1 style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:clamp(40px,5.6vw,74px); line-height:1.04; margin:0; color:#241A12; letter-spacing:-.015em; text-wrap:balance;">
+            פרגולות, דקים,<br>חיפויים ונגרות
+          </h1>
+          <div style="width:58px; height:3px; background:var(--ox,#A85C32); margin:26px 0 22px;"></div>
+          <p style="font-size:clamp(17px,1.4vw,20px); line-height:1.7; color:#5E4B38; max-width:44ch; margin:0 0 34px; font-weight:300; text-wrap:pretty;">
+            פתרונות — עבודות עץ ושיפוצים כלליים. תומר מתכנן לפי המקום, מייצר בסדנה ומתקין נקי בשטח. בעל מקצוע אחד מתחילת העבודה ועד סופה.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+            <a href="tel:0508866478" style="display:inline-flex; align-items:center; gap:11px; background:var(--ox,#A85C32); color:#FDF8F1; padding:17px 30px; border-radius:3px; font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:18.5px; box-shadow:0 12px 28px rgba(168,92,50,.26); position:relative; overflow:hidden; transition:transform .3s ease, box-shadow .3s ease;" style-hover="transform:translateY(-2px); box-shadow:0 16px 34px rgba(168,92,50,.34);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></svg>
+              דברו עם תומר
+              <span style="position:absolute; inset:0; background:linear-gradient(90deg, transparent, rgba(255,255,255,.3), transparent); width:40%; animation:om-sheen 5.5s ease-in-out infinite;"></span>
+            </a>
+            <a href="#quote" style="display:inline-flex; align-items:center; gap:9px; border:1px solid rgba(36,26,18,.2); color:#3A2C1F; padding:16px 26px; border-radius:3px; font-size:16.5px; font-weight:500; transition:border-color .3s ease, background .3s ease;" style-hover="border-color:var(--ox,#A85C32); background:#F6EDE1;">
+              קבלו הצעת מחיר
+            </a>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0; margin-top:clamp(36px,4vw,54px); border-top:1px solid rgba(36,26,18,.12);">
+            <sc-for list="{{ stats }}" as="s" hint-placeholder-count="3">
+              <div style="flex:1 1 130px; padding:20px 20px 0 0;">
+                <div style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:clamp(26px,2.6vw,36px); color:#241A12; line-height:1;">{{ s.n }}</div>
+                <div style="font-size:13px; color:#8B7660; margin-top:6px;">{{ s.label }}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="position:relative;">
+          <div style="position:relative; border-radius:4px; overflow:hidden; aspect-ratio:4/5; max-height:74vh; box-shadow:0 34px 70px rgba(36,26,18,.22);">
+            <div ref="{{ heroImg }}" style="position:absolute; inset:-7% 0; background-image:url('img/w02.jpg'); background-size:cover; background-position:center 45%; will-change:transform;"></div>
+          </div>
+          <div style="position:absolute; bottom:14px; inset-inline-start:14px; background:rgba(251,246,238,.96); border:1px solid rgba(36,26,18,.1); border-radius:3px; padding:13px 17px; box-shadow:0 14px 30px rgba(36,26,18,.22); max-width:min(230px,72%);">
+            <div style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:15.5px; color:#241A12;">פרגולת עץ וחיפוי קיר</div>
+            <div style="font-size:12.5px; color:#8B7660; margin-top:4px;">מרפסת גג · תכנון, ייצור והתקנה</div>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ heroB }}" hint-placeholder-val="{{ false }}">
+      <div style="position:relative;">
+        <div style="position:relative; height:min(62vh,660px); overflow:hidden;">
+          <div ref="{{ heroImgB }}" style="position:absolute; inset:-7%; background-image:url('img/w00.jpg'); background-size:cover; background-position:center 52%; will-change:transform;"></div>
+          <div style="position:absolute; inset:0; background:linear-gradient(90deg, rgba(36,26,18,.55), rgba(36,26,18,.12) 60%, transparent);"></div>
+        </div>
+        <div style="max-width:1320px; margin:0 auto; padding:0 clamp(15px,4vw,24px); position:relative;">
+          <div style="margin-top:clamp(-160px,-11vw,-42px); background:#FBF6EE; border-radius:4px; padding:clamp(22px,4vw,58px); max-width:min(760px,100%); box-shadow:0 -10px 60px rgba(36,26,18,.18); position:relative; z-index:2;">
+            <div style="display:inline-flex; align-items:center; gap:9px; background:#F2E9DC; border-radius:100px; padding:7px 15px; font-size:13px; color:#6B5744; margin-bottom:22px;">
+              <span style="width:6px; height:6px; background:#5C8A6B; border-radius:50%;"></span>
+              אזור אורה, ירושלים והסביבה
+            </div>
+            <h1 style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:clamp(38px,5.4vw,68px); line-height:1.05; margin:0 0 20px; color:#241A12; letter-spacing:-.015em; text-wrap:balance;">
+              עץ, אלומיניום וחיפויים
+            </h1>
+            <p style="font-size:clamp(17px,1.4vw,20px); line-height:1.7; color:#5E4B38; max-width:50ch; margin:0 0 30px; font-weight:300; text-wrap:pretty;">
+              תומר מתכנן, מייצר ומתקין פרגולות, דקים, מטבחים וחיפויי קיר. הכל מבעל מקצוע אחד, מהמדידה הראשונה ועד הבורג האחרון.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+              <a href="tel:0508866478" style="display:inline-flex; align-items:center; gap:11px; background:var(--ox,#A85C32); color:#FDF8F1; padding:17px 30px; border-radius:3px; font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:18.5px; box-shadow:0 12px 28px rgba(168,92,50,.26);">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></svg>
+                050-8866478
+              </a>
+              <a href="#quote" style="display:inline-flex; align-items:center; gap:9px; border:1px solid rgba(36,26,18,.2); color:#3A2C1F; padding:16px 26px; border-radius:3px; font-size:16.5px; font-weight:500;">
+                קבלו הצעת מחיר
+              </a>
+            </div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:0; padding:clamp(26px,3vw,40px) 0 clamp(10px,2vw,24px);">
+            <sc-for list="{{ stats }}" as="s" hint-placeholder-count="3">
+              <div style="flex:1 1 150px; padding:12px 22px 12px 0; border-inline-start:1px solid rgba(36,26,18,.12);">
+                <div style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:clamp(24px,2.4vw,32px); color:#241A12; line-height:1;">{{ s.n }}</div>
+                <div style="font-size:13px; color:#8B7660; margin-top:6px;">{{ s.label }}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+  </section>
+
+  <div style="background-color:#2E1D10; background-image:linear-gradient(rgba(30,18,9,.4), rgba(30,18,9,.5)), url('img/wood-dark.jpg'); background-size:auto, 460px 322px; border-block:1px solid rgba(36,26,18,.35); box-shadow:inset 0 1px 0 rgba(255,236,210,.14), inset 0 -1px 0 rgba(0,0,0,.3);">
+    <div style="max-width:1320px; margin:0 auto; padding:0 clamp(15px,4vw,24px); display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%,168px),1fr));">
+      <sc-for list="{{ promises }}" as="p" hint-placeholder-count="4">
+        <div style="display:flex; align-items:center; gap:12px; padding:24px 22px 24px 0; border-inline-start:1px solid rgba(255,236,210,.14);">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#E0A972" stroke-width="2" stroke-linecap="round" style="flex-shrink:0;"><path d="m4.5 12.5 5 5 10-11"></path></svg>
+          <span style="font-size:15px; color:#F3E4D0; font-weight:500;">{{ p.t }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <section id="services" style="max-width:1320px; margin:0 auto; padding:clamp(46px,7.5vw,112px) clamp(15px,4vw,24px) clamp(34px,5vw,64px);">
+    <div data-reveal="1" style="display:flex; align-items:flex-end; justify-content:space-between; gap:32px; flex-wrap:wrap; margin-bottom:clamp(32px,4vw,52px);">
+      <div>
+        <div style="font-family: 'Frank Ruhl Libre',serif; font-weight: 600; font-size: 13px; letter-spacing: .18em; color: #764920; margin-bottom: 14px">מה תומר עושה</div>
+        <h2 style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:clamp(30px,4vw,52px); line-height:1.08; margin:0; color:#241A12; letter-spacing:-.015em;">שבעה סוגי עבודה,<br>בעל מקצוע אחד</h2>
+      </div>
+      <p style="font-size: 16.5px; line-height: 1.75; color: #574533; max-width: 38ch; margin: 0; font-weight: 300; text-wrap: pretty">מהפרגולה במרפסת ועד ארון המטבח והריצוף בחצר. כל עבודה מתחילה במדידה בשטח והצעת מחיר מפורטת לפני שקונים חומר.</p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(272px,1fr)); gap:16px;">
+      <sc-for list="{{ services }}" as="sv" hint-placeholder-count="7">
+        <div data-reveal="1" style="border: 1px solid rgba(36,26,18,.11); border-radius: 4px; padding: 28px 26px 30px; position: relative; transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease, border-color .4s ease; min-height: 222px; background-color: #533924" style-hover="transform:translateY(-5px); box-shadow:0 20px 44px rgba(36,26,18,.13); border-color:rgba(168,92,50,.45);">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:20px;">
+            <span style="font-family:'Frank Ruhl Libre',serif; font-weight:600; font-size:13px; letter-spacing:.14em; color:#B7A38C;">{{ sv.num }}</span>
+            <span style="color:var(--ox,#A85C32); display:grid; place-items:center;">{{ sv.icon }}</span>
+          </div>
+          <h3 style="font-family: 'Frank Ruhl Libre',serif; font-weight: 700; font-size: 22px; margin: 0 0 10px; color: #C58A5B">{{ sv.title }}</h3>
+          <p style="font-size: 15px; line-height: 1.68; color: #B29578; margin: 0; font-weight: 300; text-wrap: pretty">{{ sv.desc }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="gallery" style="padding: clamp(56px,7vw,100px) 0; border-block: 1px solid rgba(36,26,18,.1); background-color: #3A2311D1">
+    <div style="max-width:1320px; margin:0 auto; padding:0 clamp(15px,4vw,24px);">
+      <div data-reveal="1" style="display:flex; align-items:flex-end; justify-content:space-between; gap:26px; flex-wrap:wrap; margin-bottom:28px;">
+        <div>
+          <div style="font-family:'Frank Ruhl Libre',serif; font-weight:600; font-size:13px; letter-spacing:.18em; color:var(--ox,#A85C32); margin-bottom:14px;">גלריית עבודות</div>
+          <h2 style="font-family: 'Frank Ruhl Libre',serif; font-weight: 700; font-size: clamp(30px,4vw,52px); line-height: 1.08; margin: 0; color: #DC9D6A; letter-spacing: -.015em">עבודות שנעשו בשטח</h2>
+        </div>
+        <div style="font-size:14.5px; color:#8B7660;">כל התמונות מפרויקטים של תומר · לחצו להגדלה</div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:26px;">
+        <sc-for list="{{ cats }}" as="c" hint-placeholder-count="7">
+          <button onClick="{{ c.click }}" style="font-size:14.5px; font-weight:500; padding:9px 17px; border-radius:100px; cursor:pointer; border:1px solid rgba(36,26,18,.16); background:#FFFCF7; color:#5E4B38; transition:all .28s ease;" style-hover="border-color:var(--ox,#A85C32); color:#241A12;">
+            <span style="color: {{ c.fg }}; background: {{ c.bg }};">{{ c.label }}</span>
+            <span style="opacity:.45; font-size:12px; margin-inline-start:6px;">{{ c.n }}</span>
+          </button>
+        </sc-for>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(min(46%,196px),1fr)); gap:clamp(8px,2vw,12px);">
+        <sc-for list="{{ shots }}" as="p" hint-placeholder-count="9">
+          <figure onClick="{{ p.open }}" style="margin:0; position:relative; overflow:hidden; border-radius:4px; cursor:zoom-in; background:#EFE4D4; aspect-ratio:1/1; transition:transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s ease;" style-hover="transform:translateY(-4px); box-shadow:0 18px 38px rgba(36,26,18,.2);">
+            <img src="{{ p.src }}" alt="{{ p.alt }}" loading="lazy" style="display:block; width:100%; height:100%; object-fit:cover;">
+            <figcaption style="position:absolute; inset-block-end:0; inset-inline:0; padding:26px 11px 10px; background:linear-gradient(0deg, rgba(36,26,18,.85), transparent); display:flex; align-items:flex-end; justify-content:space-between; gap:8px;">
+              <span style="font-size:12.5px; line-height:1.35; color:#F7EFE3;">{{ p.alt }}</span>
+              <span style="font-size:10.5px; letter-spacing:.04em; color:#241A12; background:#F0E3D0; padding:3px 7px; border-radius:100px; font-weight:600; white-space:nowrap;">{{ p.cat }}</span>
+            </figcaption>
+          </figure>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="words" style="max-width:1320px; margin:0 auto; padding:clamp(46px,7vw,104px) clamp(15px,4vw,24px);">
+    <div data-reveal="1" style="display:flex; align-items:center; gap:14px; margin-bottom:clamp(30px,4vw,48px); flex-wrap:wrap;">
+      <h2 style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:clamp(28px,3.6vw,48px); margin:0; color:#241A12; letter-spacing:-.015em;">מה שלקוחות אומרים</h2>
+      <span style="font-size:11.5px; letter-spacing:.12em; color:var(--ox,#A85C32); border:1px dashed rgba(168,92,50,.5); padding:5px 10px; border-radius:2px; font-weight:600;">מלל לדוגמה</span>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(292px,1fr)); gap:18px;">
+      <sc-for list="{{ words }}" as="w" hint-placeholder-count="3">
+        <blockquote data-reveal="1" style="margin: 0; border: 1px solid rgba(36,26,18,.11); border-radius: 4px; padding: 30px 28px 26px; transition: transform .4s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease; background-color: #543A23" style-hover="transform:translateY(-5px); box-shadow:0 20px 44px rgba(36,26,18,.12);">
+          <div style="color:#C98A2B; font-size:14px; letter-spacing:.2em; margin-bottom:16px;">★★★★★</div>
+          <p style="font-family: 'Frank Ruhl Libre',serif; font-weight: 400; font-size: 18px; line-height: 1.72; color: #D0AB89; margin: 0 0 22px; text-wrap: pretty">{{ w.text }}</p>
+          <footer style="display:flex; align-items:center; gap:12px; border-top:1px solid rgba(36,26,18,.1); padding-top:16px;">
+            <span style="width:36px; height:36px; border-radius:50%; background:#F0E3D0; display:grid; place-items:center; font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:15px; color:#8A5A3B;">{{ w.initial }}</span>
+            <span style="display:flex; flex-direction:column; line-height:1.35;">
+              <span style="font-weight: 600; font-size: 15px; color: #AD8565">{{ w.name }}</span>
+              <span style="font-size: 13px; color: #BDA891">{{ w.where }}</span>
+            </span>
+          </footer>
+        </blockquote>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="quote" style="background-color:#2C1B0F; background-image:linear-gradient(rgba(28,17,8,.62), rgba(24,14,7,.72)), url('img/wood-dark.jpg'); background-size:auto, 520px 364px; box-shadow:inset 0 1px 0 rgba(255,236,210,.12);">
+    <div style="max-width:1320px; margin:0 auto; padding:clamp(46px,7vw,100px) clamp(15px,4vw,24px); display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%,320px),1fr)); gap:clamp(26px,5vw,62px); align-items:start;">
+      <div data-reveal="1">
+        <div style="font-family:'Frank Ruhl Libre',serif; font-weight:600; font-size:13px; letter-spacing:.18em; color:#D19B6E; margin-bottom:14px;">בקשת הצעת מחיר</div>
+        <h2 style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:clamp(30px,4.2vw,52px); line-height:1.08; margin:0 0 18px; color:#FBF3E8; letter-spacing:-.015em;">ספרו מה צריך,<br>תומר יחזור עם מחיר</h2>
+        <p style="font-size:17px; line-height:1.72; color:#C4B2A0; max-width:42ch; margin:0 0 32px; font-weight:300; text-wrap:pretty;">מדידה בשטח ללא התחייבות, הצעת מחיר מפורטת עם חומרים ולוח זמנים. תשובה תוך יום עסקים.</p>
+        <div style="display:flex; flex-direction:column; gap:0; border-top:1px solid rgba(251,243,232,.16);">
+          <a href="tel:0508866478" style="display:flex; align-items:center; gap:14px; padding:20px 0; border-bottom:1px solid rgba(251,243,232,.14);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#D19B6E" stroke-width="1.8" stroke-linecap="round" style="flex-shrink:0;"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></svg>
+            <span style="display:flex; flex-direction:column; line-height:1.35;">
+              <span style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:20px; color:#FBF3E8;">050-8866478</span>
+              <span style="font-size:13px; color:#A08D79;">שיחה ישירה עם תומר</span>
+            </span>
+          </a>
+          <div style="display:flex; align-items:center; gap:14px; padding:20px 0; border-bottom:1px solid rgba(251,243,232,.14);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#D19B6E" stroke-width="1.8" stroke-linecap="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="9.2"></circle><path d="M12 7v5.4l3.4 2"></path></svg>
+            <span style="display:flex; flex-direction:column; line-height:1.35;">
+              <span style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:17px; color:#FBF3E8;">א׳–ה׳ 9:00–18:00</span>
+              <span style="font-size:13px; color:#A08D79;">שישי בתיאום מראש</span>
+            </span>
+          </div>
+          <div style="display:flex; align-items:center; gap:14px; padding:20px 0; border-bottom:1px solid rgba(251,243,232,.14);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#D19B6E" stroke-width="1.8" stroke-linecap="round" style="flex-shrink:0;"><path d="M20 10.5c0 6-8 11.5-8 11.5S4 16.5 4 10.5a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10.3" r="2.7"></circle></svg>
+            <span style="display:flex; flex-direction:column; line-height:1.35;">
+              <span style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:17px; color:#FBF3E8;">אזור אורה</span>
+              <span style="font-size:13px; color:#A08D79;">ירושלים והסביבה</span>
+            </span>
+          </div>
+          <a href="https://www.facebook.com/pitronot" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:14px; padding:20px 0;">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="#D19B6E" style="flex-shrink:0;"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.6V13h2.7v8h3.2Z"></path></svg>
+            <span style="display:flex; flex-direction:column; line-height:1.35;">
+              <span style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:17px; color:#FBF3E8;">פתרונות בפייסבוק</span>
+              <span style="font-size:13px; color:#A08D79;">עבודות עץ ושיפוצים כלליים · תמונות מהשטח</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div data-reveal="1" style="background:#FBF6EE; border-radius:4px; padding:clamp(24px,3vw,38px); box-shadow:0 30px 70px rgba(0,0,0,.3);">
+        <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+          <div>
+            <h3 style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:25px; margin:0 0 6px; color:#241A12;">טופס יצירת קשר</h3>
+            <p style="font-size:14.5px; color:#7A6551; margin:0 0 24px;">מלאו את הפרטים ותומר יחזור אליכם. שדות חובה מסומנים.</p>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%,160px),1fr)); gap:14px; margin-bottom:14px;">
+              <label style="display:flex; flex-direction:column; gap:7px; font-size:13.5px; color:#5E4B38; font-weight:500;">
+                שם מלא *
+                <input type="text" placeholder="שם" style="border:1px solid rgba(36,26,18,.2); background:#FFFCF7; padding:12px 13px; border-radius:3px; font-size:15px; color:#241A12;">
+              </label>
+              <label style="display:flex; flex-direction:column; gap:7px; font-size:13.5px; color:#5E4B38; font-weight:500;">
+                טלפון *
+                <input type="tel" placeholder="050-0000000" style="border:1px solid rgba(36,26,18,.2); background:#FFFCF7; padding:12px 13px; border-radius:3px; font-size:15px; color:#241A12;">
+              </label>
+            </div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%,160px),1fr)); gap:14px; margin-bottom:14px;">
+              <label style="display:flex; flex-direction:column; gap:7px; font-size:13.5px; color:#5E4B38; font-weight:500;">
+                סוג העבודה
+                <select style="border:1px solid rgba(36,26,18,.2); background:#FFFCF7; padding:12px 13px; border-radius:3px; font-size:15px; color:#241A12;">
+                  <sc-for list="{{ serviceNames }}" as="n" hint-placeholder-count="7">
+                    <option>{{ n }}</option>
+                  </sc-for>
+                </select>
+              </label>
+              <label style="display:flex; flex-direction:column; gap:7px; font-size:13.5px; color:#5E4B38; font-weight:500;">
+                גודל משוער (מ״ר)
+                <input type="text" placeholder="לדוגמה 18" style="border:1px solid rgba(36,26,18,.2); background:#FFFCF7; padding:12px 13px; border-radius:3px; font-size:15px; color:#241A12;">
+              </label>
+            </div>
+            <label style="display:flex; flex-direction:column; gap:7px; font-size:13.5px; color:#5E4B38; font-weight:500; margin-bottom:22px;">
+              פרטים נוספים
+              <textarea rows="3" placeholder="מה צריך לעשות, מתי, ואיפה" style="border:1px solid rgba(36,26,18,.2); background:#FFFCF7; padding:12px 13px; border-radius:3px; font-size:15px; color:#241A12; resize:vertical;"></textarea>
+            </label>
+            <button onClick="{{ send }}" style="width:100%; background:var(--ox,#A85C32); color:#FDF8F1; border:none; padding:17px; border-radius:3px; font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:18.5px; cursor:pointer; box-shadow:0 12px 26px rgba(168,92,50,.28); transition:transform .3s ease, filter .3s ease;" style-hover="transform:translateY(-2px); filter:brightness(1.06);">
+              שליחת הבקשה
+            </button>
+            <div style="text-align:center; font-size:13.5px; color:#8B7660; margin-top:14px;">או פשוט <a href="tel:0508866478" style="border-bottom:1px solid rgba(168,92,50,.4);">התקשרו 050-8866478</a></div>
+          </div>
+        </sc-if>
+        <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:44px 10px; text-align:center;">
+            <div style="width:56px; height:56px; margin:0 auto 20px; border-radius:50%; background:var(--ox,#A85C32); display:grid; place-items:center;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FDF8F1" stroke-width="2.4" stroke-linecap="round"><path d="m4.5 12.5 5 5 10-11"></path></svg>
+            </div>
+            <h3 style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:24px; margin:0 0 10px; color:#241A12;">הבקשה נשלחה</h3>
+            <p style="font-size:15.5px; color:#6B5744; margin:0 0 22px; line-height:1.7;">תומר יחזור אליכם תוך יום עסקים. לעניין דחוף — 050-8866478.</p>
+            <button onClick="{{ reset }}" style="background:none; border:1px solid rgba(36,26,18,.22); color:#4A3A2A; padding:11px 20px; border-radius:3px; font-size:14.5px; cursor:pointer;">שליחת בקשה נוספת</button>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background-color:#1F1408; background-image:linear-gradient(rgba(20,12,5,.78), rgba(16,9,4,.86)), url('img/wood-dark.jpg'); background-size:auto, 460px 322px; padding:clamp(38px,5vw,66px) clamp(15px,4vw,24px) 0; box-shadow:inset 0 1px 0 rgba(255,236,210,.1);">
+    <div style="max-width:1320px; margin:0 auto; display:flex; flex-wrap:wrap; gap:38px; justify-content:space-between; align-items:flex-start; padding-bottom:38px;">
+      <div style="max-width:34ch;">
+        <div style="display:flex; align-items:center; gap:13px; margin-bottom:14px;">
+          <img src="img/logo-sm.png" alt="פתרונות" style="width:58px; height:58px; display:block;">
+          <span style="display:flex; flex-direction:column; line-height:1.15;">
+            <span style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:25px; color:#FBF3E8;">פתרונות</span>
+            <span style="font-size:12px; letter-spacing:.14em; color:#9C8874;">עץ · אלומיניום · חיפויים</span>
+          </span>
+        </div>
+        <p style="font-size:15px; line-height:1.72; color:#B5A18D; margin:0 0 18px; font-weight:300; text-wrap:pretty;">תכנון, ייצור והתקנה באזור אורה, ירושלים והסביבה. עבודות עץ ואלומיניום, חיפויים, פרגולות, דקים, מטבחים ושיפוצים.</p>
+        <a href="https://www.facebook.com/pitronot" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:9px; border:1px solid rgba(251,243,232,.24); border-radius:3px; padding:9px 14px; font-size:14px; color:#E3D2BC;" style-hover="border-color:#E0A972; color:#F6E9D6;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.6V13h2.7v8h3.2Z"></path></svg>
+          פתרונות עבודות עץ ושיפוצים כלליים
+        </a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:11px; font-size:15px;">
+        <div style="font-family:'Frank Ruhl Libre',serif; font-weight:600; font-size:12.5px; letter-spacing:.14em; color:#7E6C5A; margin-bottom:4px;">ניווט</div>
+        <a href="#services" style="color:#D8C7B3;">שירותים</a>
+        <a href="#gallery" style="color:#D8C7B3;">גלריית עבודות</a>
+        <a href="#words" style="color:#D8C7B3;">המלצות לקוחות</a>
+        <a href="#quote" style="color:#D8C7B3;">בקשת הצעת מחיר</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:11px; font-size:15px; color:#B5A18D;">
+        <div style="font-family:'Frank Ruhl Libre',serif; font-weight:600; font-size:12.5px; letter-spacing:.14em; color:#7E6C5A; margin-bottom:4px;">יצירת קשר</div>
+        <a href="tel:0508866478" style="font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:21px; color:#FBF3E8;">050-8866478</a>
+        <span>א׳–ה׳ 9:00–18:00</span>
+        <span>אזור אורה, ירושלים והסביבה</span>
+      </div>
+    </div>
+    <div style="max-width:1320px; margin:0 auto; border-top:1px solid rgba(251,243,232,.12); padding:18px 0 26px; display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; font-size:12.5px; color:#7E6C5A;">
+      <span>© 2026 פתרונות — עבודות עץ ושיפוצים כלליים · תומר</span>
+      <span>הטקסטים באתר לדוגמה · התמונות מפרויקטים אמיתיים</span>
+    </div>
+    <div style="height:64px;"></div>
+  </footer>
+
+  <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed; inset-inline:0; bottom:0; z-index:55; display:flex; background:#FBF6EE; border-top:1px solid rgba(36,26,18,.14); box-shadow:0 -8px 26px rgba(36,26,18,.18);">
+      <a href="tel:0508866478" style="flex:2; display:flex; align-items:center; justify-content:center; gap:10px; background:var(--ox,#A85C32); color:#FDF8F1; font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:18px; padding:16px 12px; min-height:56px;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></svg>
+        התקשרו לתומר
+      </a>
+      <a href="#quote" style="flex:1; display:flex; align-items:center; justify-content:center; color:#3A2C1F; font-family:'Frank Ruhl Libre',serif; font-weight:700; font-size:16px; padding:16px 10px; min-height:56px;">הצעת מחיר</a>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ lb }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeLb }}" style="position:fixed; inset:0; z-index:70; background:rgba(28,20,14,.93); display:flex; align-items:center; justify-content:center; padding:clamp(14px,4vw,50px); cursor:zoom-out; backdrop-filter:blur(4px);">
+      <button onClick="{{ prevLb }}" style="position:absolute; inset-inline-end:14px; top:50%; transform:translateY(-50%); width:46px; height:46px; border-radius:50%; border:1px solid rgba(251,243,232,.3); background:rgba(36,26,18,.6); color:#F0E3D0; font-size:22px; cursor:pointer;">›</button>
+      <button onClick="{{ nextLb }}" style="position:absolute; inset-inline-start:14px; top:50%; transform:translateY(-50%); width:46px; height:46px; border-radius:50%; border:1px solid rgba(251,243,232,.3); background:rgba(36,26,18,.6); color:#F0E3D0; font-size:22px; cursor:pointer;">‹</button>
+      <figure style="margin:0; max-width:min(1100px,100%); max-height:100%; display:flex; flex-direction:column; gap:14px; align-items:center;">
+        <div role="img" aria-label="{{ lbAlt }}" style="width:min(1100px,86vw); height:min(70vh,760px); border-radius:3px; background-image: {{ lbBg }}; background-size:contain; background-repeat:no-repeat; background-position:center; filter:drop-shadow(0 30px 60px rgba(0,0,0,.55));"></div>
+        <figcaption style="display:flex; align-items:center; gap:14px; color:#DDCDB8; font-size:15px; flex-wrap:wrap; justify-content:center;">
+          <span style="font-size:11.5px; letter-spacing:.08em; background:#F0E3D0; color:#241A12; padding:4px 10px; border-radius:100px; font-weight:600;">{{ lbCat }}</span>
+          {{ lbAlt }}
+          <span style="color:#9C8874; font-size:13px;">{{ lbPos }}</span>
+        </figcaption>
+      </figure>
+    </div>
+  </sc-if>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;heroVariant&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;A&quot;,&quot;B&quot;],&quot;default&quot;:&quot;A&quot;,&quot;tsType&quot;:&quot;'A'|'B'&quot;,&quot;section&quot;:&quot;תצוגה&quot;},&quot;accentColor&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;options&quot;:[&quot;#B8763A&quot;,&quot;#A85C32&quot;,&quot;#8A5A3B&quot;,&quot;#96442E&quot;],&quot;default&quot;:&quot;#B8763A&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;תצוגה&quot;},&quot;sampleNotice&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;תצוגה&quot;}}">
+const ICON = (paths) => React.createElement('svg', {width:25, height:25, viewBox:'0 0 24 24', fill:'none', stroke:'currentColor', strokeWidth:1.5, strokeLinecap:'round', strokeLinejoin:'round'},
+  paths.map((p, i) => React.createElement(p.t || 'path', Object.assign({key:i}, p.a))));
+
+const SERVICES = [
+  {num:'01', title:'פרגולות ודקים', desc:'פרגולות עץ ואלומיניום, דקים ומרפסות. תכנון לפי המקום, ייצור והתקנה.',
+   icon:[{a:{d:'M2 7h20'}},{a:{d:'M4 7v13'}},{a:{d:'M20 7v13'}},{a:{d:'M6 11h12M6 15h12'}}]},
+  {num:'02', title:'נגרות', desc:'שולחנות, ספסלים, מחסני עץ ורהיטי חוץ. עץ מלא, חיתוך והרכבה בסדנה.',
+   icon:[{a:{d:'M3 17 14 6l4 4L7 21H3v-4Z'}},{a:{d:'M14 6l2-2 4 4-2 2'}},{a:{d:'M4 17h3v3'}}]},
+  {num:'03', title:'מטבחים וארונות', desc:'ארונות מטבח, ארונות קיר ופתרונות אחסון לפי מידה, כולל פרזול והתקנה.',
+   icon:[{t:'rect', a:{x:'3', y:'4', width:'18', height:'16', rx:'1.5'}},{a:{d:'M12 4v16'}},{a:{d:'M9 11h1.5M13.5 11H15'}}]},
+  {num:'04', title:'ריצוף וחיפוי', desc:'ריצוף, דק סינתטי, דשא ולוחות חיפוי לקירות פנים וחוץ. יישור וניקוז.',
+   icon:[{t:'rect', a:{x:'3', y:'3', width:'8', height:'8'}},{t:'rect', a:{x:'13', y:'3', width:'8', height:'8'}},{t:'rect', a:{x:'3', y:'13', width:'8', height:'8'}},{t:'rect', a:{x:'13', y:'13', width:'8', height:'8'}}]},
+  {num:'05', title:'בטון ובנייה', desc:'יסודות, משטחי בטון, קירות תמך ועבודות בנייה שמחזיקות את כל השאר.',
+   icon:[{a:{d:'M2 20h20'}},{a:{d:'M4 20V9l8-5 8 5v11'}},{a:{d:'M9 20v-6h6v6'}}]},
+  {num:'06', title:'שיפוצים כלליים', desc:'שיפוץ דירה או חדר מקצה לקצה, בתיאום מקצועות וללא ניהול מצד הלקוח.',
+   icon:[{a:{d:'M14.5 6.5a3.5 3.5 0 1 0 4 4L21 8l-5-5-2.5 2.5Z'}},{a:{d:'M13 9 4 18v2h2l9-9'}}]},
+  {num:'07', title:'הרכבת רהיטים', desc:'הרכבה והתקנה של רהיטים, מדפים, תליות ומסכי טלוויזיה — נקי ומיושר.',
+   icon:[{a:{d:'M6 3v7a3 3 0 0 0 6 0V3'}},{a:{d:'M9 13v8'}},{t:'rect', a:{x:'16', y:'3', width:'4', height:'11', rx:'1'}},{a:{d:'M18 14v7'}}]}
+];
+
+const SHOTS = [
+  {f:'w02', cat:'חיפויים', alt:'חיפוי קיר ופרגולה במרפסת גג'},
+  {f:'w11', cat:'אלומיניום', alt:'פרגולת אלומיניום לבנה בחצר'},
+  {f:'w08', cat:'דקים', alt:'דק עץ סביב ג׳קוזי'},
+  {f:'w14', cat:'חיפויים', alt:'קיר טלוויזיה בחיפוי עץ'},
+  {f:'w00', cat:'פרגולות', alt:'פרגולת עץ עם הצללה על מרפסת'},
+  {f:'w13', cat:'דקים', alt:'דק עץ במרפסת, צילום לילה'},
+  {f:'w07', cat:'נגרות', alt:'שולחנות עץ מלא בייצור'},
+  {f:'w10', cat:'נגרות', alt:'מחסן עץ מעוצב בגינה'},
+  {f:'w01', cat:'אלומיניום', alt:'מעקות אלומיניום למרפסות'},
+  {f:'w16', cat:'דקים', alt:'בריכה עם חיפוי עץ מסביב'},
+  {f:'w12', cat:'פרגולות', alt:'פרגולה לבנה על חזית אבן'},
+  {f:'w05', cat:'דשא וגינון', alt:'דשא סינתטי ודק בחצר'},
+  {f:'w03', cat:'פרגולות', alt:'פרגולת עץ מעל דלת הכנסה'},
+  {f:'w09', cat:'נגרות', alt:'נדנדת עץ לחצר'},
+  {f:'w04', cat:'דשא וגינון', alt:'דשא סינתטי בחצר צרה'},
+  {f:'w15', cat:'אלומיניום', alt:'מסגרות מתכת בייצור'},
+  {f:'w06', cat:'חיפויים', alt:'חיפוי פנים וריצוף בחדר'}
+];
+
+const CATS = ['הכל', 'פרגולות', 'דקים', 'חיפויים', 'נגרות', 'אלומיניום', 'דשא וגינון'];
+
+class Component extends DCLogic {
+  state = { cat:'הכל', lb:null, sent:false, banner:true, w:1200, variant:null };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ w: window.innerWidth });
+    this._onResize();
+    window.addEventListener('resize', this._onResize);
+
+    this._io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        this.show(en.target);
+        this._io.unobserve(en.target);
+      });
+    }, { rootMargin:'0px 0px -6% 0px', threshold:0.05 });
+
+    this._onScroll = () => {
+      const y = window.scrollY || 0;
+      [this.heroImg, this.heroImgB].forEach((el, i) => {
+        if (el) el.style.transform = 'translate3d(0,' + (y * (i ? 0.13 : 0.09)) + 'px,0)';
+      });
+      this.rescue();
+    };
+    window.addEventListener('scroll', this._onScroll, { passive:true });
+
+    this._onKey = (e) => {
+      if (this.state.lb === null) return;
+      if (e.key === 'Escape') this.setState({ lb:null });
+      if (e.key === 'ArrowLeft') this.step(1);
+      if (e.key === 'ArrowRight') this.step(-1);
+    };
+    window.addEventListener('keydown', this._onKey);
+
+    requestAnimationFrame(() => this.armReveals());
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+    window.removeEventListener('scroll', this._onScroll);
+    window.removeEventListener('keydown', this._onKey);
+    if (this._io) this._io.disconnect();
+  }
+
+  show(el) {
+    el.style.opacity = '1';
+    el.style.transform = 'none';
+    el.dataset.revealDone = '1';
+  }
+
+  /** safety net: anything armed but still hidden while inside the viewport gets shown */
+  rescue() {
+    document.querySelectorAll('[data-reveal][data-reveal-armed]:not([data-reveal-done])').forEach((el) => {
+      if (el.getBoundingClientRect().top < window.innerHeight * 0.98) this.show(el);
+    });
+  }
+
+  armReveals() {
+    if (!this._io) return;
+    document.querySelectorAll('[data-reveal]').forEach((el, i) => {
+      if (el.dataset.revealArmed) return;
+      el.dataset.revealArmed = '1';
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.94) { el.dataset.revealDone = '1'; return; }
+      el.style.transition = 'opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1)';
+      el.style.transitionDelay = (i % 4) * 65 + 'ms';
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(24px)';
+      this._io.observe(el);
+    });
+  }
+
+  componentDidUpdate() { this.armReveals(); this.rescue(); }
+
+  filtered() {
+    const c = this.state.cat;
+    return c === 'הכל' ? SHOTS : SHOTS.filter(s => s.cat === c);
+  }
+
+  step(d) {
+    const list = this.filtered();
+    const i = (this.state.lb + d + list.length) % list.length;
+    this.setState({ lb:i });
+  }
+
+  renderVals() {
+    const list = this.filtered();
+    const variant = this.state.variant || this.props.heroVariant || 'A';
+    const lbItem = this.state.lb === null ? null : list[this.state.lb];
+
+    return {
+      ox: this.props.accentColor || '#B8763A',
+      heroA: variant === 'A',
+      heroB: variant === 'B',
+      isMobile: this.state.w < 820,
+      isDesktop: this.state.w >= 820,
+      switcherBottom: this.state.w < 820 ? '70px' : '16px',
+      showBanner: this.state.banner && (this.props.sampleNotice !== false),
+      hideBanner: () => this.setState({ banner:false }),
+      heroImg: (el) => { this.heroImg = el; },
+      heroImgB: (el) => { this.heroImgB = el; },
+
+      stats: [
+        { n:'12', label:'שנות ניסיון (לדוגמה)' },
+        { n:'400+', label:'פרויקטים (לדוגמה)' },
+        { n:'12 חוד׳', label:'אחריות על העבודה' }
+      ],
+
+      promises: [
+        { t:'מדידה בשטח ללא עלות' },
+        { t:'הצעת מחיר מפורטת' },
+        { t:'לוחות זמנים שנשמרים' },
+        { t:'אחריות על העבודה' }
+      ],
+
+      services: SERVICES.map(s => ({ num:s.num, title:s.title, desc:s.desc, icon:ICON(s.icon) })),
+      serviceNames: SERVICES.map(s => s.title),
+
+      cats: CATS.map(c => ({
+        label: c,
+        n: c === 'הכל' ? SHOTS.length : SHOTS.filter(s => s.cat === c).length,
+        fg: this.state.cat === c ? '#FDF8F1' : '#5E4B38',
+        bg: this.state.cat === c ? (this.props.accentColor || '#B8763A') : 'transparent',
+        click: () => this.setState({ cat:c, lb:null })
+      })),
+
+      shots: list.map((s, i) => ({
+        src: 'img/' + s.f + '.jpg',
+        alt: s.alt,
+        cat: s.cat,
+        open: () => this.setState({ lb:i })
+      })),
+
+      lb: this.state.lb !== null,
+      lbBg: lbItem ? "url('img/" + lbItem.f + ".png')" : 'none',
+      lbAlt: lbItem ? lbItem.alt : '',
+      lbCat: lbItem ? lbItem.cat : '',
+      lbPos: lbItem ? (this.state.lb + 1) + ' / ' + list.length : '',
+      closeLb: () => this.setState({ lb:null }),
+      nextLb: (e) => { e.stopPropagation(); this.step(1); },
+      prevLb: (e) => { e.stopPropagation(); this.step(-1); },
+
+      words: [
+        { text:'תומר בנה לנו פרגולת עץ על מרפסת הגג. הגיע למדידה, חזר עם הצעה מפורטת, וסיים בזמן שאמר. אחרי העבודה השאיר את המרפסת נקייה.', name:'דנה כ׳', where:'מרפסת גג, ירושלים', initial:'ד' },
+        { text:'החלפנו את כל הריצוף בחצר ובנינו דק. עבודה מדויקת, בלי הפתעות במחיר, ובלי שהיינו צריכים לנהל אף אחד.', name:'אבי מ׳', where:'חצר פרטית, אורה', initial:'א' },
+        { text:'ארון מטבח לפי מידה בחדר לא ישר. תומר מדד, ייצר והתקין — נראה כאילו הקיר נבנה סביבו.', name:'רותם ל׳', where:'מטבח, מבשרת', initial:'ר' }
+      ],
+
+      notSent: !this.state.sent,
+      sent: this.state.sent,
+      send: () => this.setState({ sent:true }),
+      reset: () => this.setState({ sent:false }),
+
+      variants: ['A','B'].map(v => ({
+        label: v,
+        fg: variant === v ? (this.props.accentColor || '#B8763A') : '#8B7660',
+        click: () => this.setState({ variant:v })
+      }))
+    };
+  }
+}
+
+</script>
+</body>
+</html>
